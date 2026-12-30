@@ -1,5 +1,11 @@
 # Android Auto+
 
+## 简体中文版
+
+此 fork 的 v3.6.0 简体中文版基于 [上游 v3.6.0](https://github.com/aaayd/SensusAndroidAutoPlus/releases/tag/v3.6.0)，汉化了首页、连接提示、设置、仪表地图选项、数字键盘和故障提示。
+
+离线安装包见 [v3.6.0-zh_CN 发布页](https://github.com/flyhunterl/SensusAndroidAutoPlus/releases/tag/v3.6.0-zh_CN)。下载 `AndroidAutoPlus_v3.6.0_zh_CN_Homebrew.vbf`，在停车状态下通过车机 Homebrew 的 **Install from USB** 安装。使用前请阅读下方的兼容性与安装风险说明。源码与许可见本仓库。
+
 > [!NOTE]
 > Yes, this is almost entirely written by an LLM. Do with that what you will.
 

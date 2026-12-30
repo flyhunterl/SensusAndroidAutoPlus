@@ -51,6 +51,6 @@ def write_manifest(c, out):
     for lang in TTS_LANGS:
         L += ["[TTSName%s]" % lang, 'ApplicationNameTTS     = "%s"' % name]
     project = os.path.splitext(exe)[0]
-    L += ["", "[Framework]", 'BuildVersion = "v%s"' % c["VersionName"], 'IhuGenerations = "ALL"', 'AppStatus   = "Debug"',
+    L += ["", "[Framework]", 'BuildVersion = "%s"' % c.get("BuildVersion", "v" + c["VersionName"]), 'IhuGenerations = "ALL"', 'AppStatus   = "Debug"',
           'AppIcon     = "tile_icon.png"', 'ProjectApplicationName = "%s"' % project, 'ProjectName = "%s"' % project, ""]
     open(out, "wb").write("\n".join(L).encode("utf-16"))
